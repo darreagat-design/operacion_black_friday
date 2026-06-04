@@ -32,3 +32,16 @@ La API quedara disponible en `http://localhost:4000`.
 
 - `http://localhost:4000/api/health`
 - `http://localhost:4000/metrics`
+
+## Ejecucion con Docker
+
+```bash
+docker compose up --build
+```
+
+- Backend: `http://localhost:4000/api/health`
+- Metrics: `http://localhost:4000/metrics`
+- Prometheus: `http://localhost:9090`
+- Grafana: `http://localhost:3001`
+- Usuario Grafana: `admin`
+- Password Grafana: `admin`
