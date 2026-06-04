@@ -1,0 +1,23 @@
+{
+  "name": "operacion-black-friday-backend",
+  "version": "1.0.0",
+  "description": "Backend del Sprint 1 para pruebas de observabilidad, rendimiento y carga.",
+  "main": "src/server.js",
+  "scripts": {
+    "dev": "node --watch src/server.js",
+    "start": "node src/server.js"
+  },
+  "keywords": [
+    "express",
+    "prometheus",
+    "observability",
+    "performance"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "prom-client": "^15.1.3"
+  }
+}
